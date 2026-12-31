@@ -1,0 +1,8 @@
+{
+  "marca": "Café Alcor",
+  "estilo": "ilustración plana de formas geométricas grandes, con mucho espacio libre",
+  "colores": ["#00603A", "#E3A82B", "#A9713F", "#F4F1EA"],
+  "evitar": ["texto dentro de la imagen", "logotipos", "rostros reconocibles"],
+  "prohibido": ["logo", "logotipo", "famoso", "famosa", "Disney"],
+  "porDia": 3
+}
